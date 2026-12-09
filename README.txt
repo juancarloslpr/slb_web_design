@@ -15,5 +15,5 @@ Color:
 Primary brand color: #003366
 
 Notes:
-The ENI metrics shown are copied from the supplied reference image. Woodside metrics are placeholders (—), since no values were supplied.
-The rig illustrations are CSS shapes, not official client or SLB artwork.
+The ENI and Woodside metrics shown are not oficial it's just an example.
+The illustrations are CSS shapes, not official client or SLB artwork.
