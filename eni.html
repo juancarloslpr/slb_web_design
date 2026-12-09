@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ENI Inventory Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dashboard">
+    <header class="topbar"><a class="brand" href="select.html"><span><img src="./SLB_Logo_2022.svg.webp" alt="slb-logo"
+                    width="120" height="80"></span></a>
+        <div class="top-actions"><a class="back-link" href="select.html">← Switch workspace</a><span>Juan Carlos
+                Lopez</span>
+            <div class="avatar">JC</div>
+        </div>
+    </header>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="side-label">ENI workspace</div><a class="side-link active" href="#"><span
+                    class="side-icon">▦</span><span>Stock Overview<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">View inventory and
+                        availability</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">▤</span><span>ENI Stock Overview<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">View client's
+                        inventory</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">♧</span><span>Consumptions<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">Installed
+                        equipment</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">✎</span><span>Edit<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">Update, add and clean up
+                        data</small></span></a><a class="side-link " href="#"><span class="side-icon">⇄</span><span>Bulk
+                    Mobilization<small style="display:block;font-weight:400;opacity:.72;margin-top:3px">Move equipment
+                        in bulk</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">⌖</span><span>Traceability<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">Track movements and
+                        history</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">↻</span><span>Bulk Rotation<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">Rotate
+                        equipment</small></span></a><a class="side-link " href="#"><span
+                    class="side-icon">⟳</span><span>Rotations<small
+                        style="display:block;font-weight:400;opacity:.72;margin-top:3px">Rotation
+                        status</small></span></a>
+        </aside>
+        <main class="main">
+            <div class="main-heading">
+                <div>
+                    <div class="eyebrow">Principal overview / ENI</div>
+                    <h1>ENI Inventory Management</h1>
+                    <p>Monitor ENI stock, installed equipment and inventory movements.</p>
+                </div>
+                <div class="welcome-pill">● &nbsp; Workspace overview</div>
+            </div>
+
+            <section class="consumption-section">
+
+                <div class="consumption-header">
+                    <div>
+                        <div class="eyebrow">Inventory analytics</div>
+                        <h2>Well Consumption Overview</h2>
+                        <p>Equipment and material consumption by well.</p>
+                    </div>
+
+                    <div class="period-label">
+                        <span>●</span> Current period
+                    </div>
+                </div>
+
+                <div class="consumption-content">
+
+                    <div class="chart-card">
+                        <div class="chart-title">
+                            <div>
+                                <h3>Consumption by Well</h3>
+                                <p>Equipment consumption distribution</p>
+                            </div>
+                            <span class="chart-badge">TOP WELLS</span>
+                        </div>
+
+                        <div class="chart-list">
+
+                            <div class="well-item">
+                                <div class="well-info">
+                                    <strong>AMOCA 8REE2</strong>
+                                    <span>185 items</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width:92%"></div>
+                                </div>
+                            </div>
+
+                            <div class="well-item">
+                                <div class="well-info">
+                                    <strong>MIZTON 8REE</strong>
+                                    <span>156 items</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width:78%"></div>
+                                </div>
+                            </div>
+
+                            <div class="well-item">
+                                <div class="well-info">
+                                    <strong>AMOCA 31DE</strong>
+                                    <span>124 items</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width:62%"></div>
+                                </div>
+                            </div>
+
+                            <div class="well-item">
+                                <div class="well-info">
+                                    <strong>AMOCA 12</strong>
+                                    <span>98 items</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width:49%"></div>
+                                </div>
+                            </div>
+
+                            <div class="well-item">
+                                <div class="well-info">
+                                    <strong>MIZTON 5</strong>
+                                    <span>65 items</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width:32.5%"></div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="chart-footer">
+                            <span>Consumption records</span>
+                            <strong>628 items</strong>
+                        </div>
+                    </div>
+
+                    <div class="consumption-summary">
+
+                        <div class="summary-card">
+                            <span class="summary-icon">▤</span>
+                            <p>Total consumption</p>
+                            <h2>628</h2>
+                            <small>Items consumed</small>
+                        </div>
+
+                        <div class="summary-card">
+                            <span class="summary-icon">⌖</span>
+                            <p>Active wells</p>
+                            <h2>05</h2>
+                            <small>Wells with consumption</small>
+                        </div>
+
+                        <div class="summary-card highlight-card">
+                            <span class="summary-icon">↑</span>
+                            <p>Highest consumption</p>
+                            <h2>AMOCA 8REE2</h2>
+                            <small>185 items consumed</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+            
+            <div class="section-title">
+                <h2>Quick access</h2><span>MANAGEMENT TOOLS</span>
+            </div>
+            <section class="quick-grid"><a class="quick-card" href="#"><span
+                        class="quick-icon">▤</span><span><strong>Master Data</strong><small>Configure wells, users and
+                            locations</small></span></a><a class="quick-card" href="#"><span
+                        class="quick-icon">▥</span><span><strong>Analytics & Reports</strong><small>Explore inventory
+                            insights</small></span></a></section>
+            <div class="section-title">
+                <h2>Live inventory metrics</h2><span>OVERVIEW</span>
+            </div>
+
+            <section class="metrics">
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <div class="metric-icon">▦</div>
+                        <span class="metric-tag">Inventory</span>
+                    </div>
+                    <span class="metric-label">Total Items</span>
+                    <strong>12,739</strong>
+                    <div class="metric-bottom">
+                        <div class="metric-bar">
+                            <div style="width:100%"></div>
+                        </div>
+                        <small>Overall inventory</small>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <div class="metric-icon">▤</div>
+                        <span class="metric-tag">Available</span>
+                    </div>
+                    <span class="metric-label">Stock Items</span>
+                    <strong>6,223</strong>
+                    <div class="metric-bottom">
+                        <div class="metric-bar">
+                            <div style="width:48.8%"></div>
+                        </div>
+                        <small>48.8% of total inventory</small>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <div class="metric-icon">⌖</div>
+                        <span class="metric-tag">Operational</span>
+                    </div>
+                    <span class="metric-label">Installed in Wells</span>
+                    <strong>4,341</strong>
+                    <div class="metric-bottom">
+                        <div class="metric-bar">
+                            <div style="width:34.1%"></div>
+                        </div>
+                        <small>34.1% of total inventory</small>
+                    </div>
+                </div>
+
+                <div class="metric-card rotation-card">
+                    <div class="metric-top">
+                        <div class="metric-icon">↻</div>
+                        <span class="metric-tag">Attention</span>
+                    </div>
+                    <span class="metric-label">Items to be Rotated</span>
+                    <strong>04</strong>
+                    <div class="metric-bottom">
+                        <div class="rotation-status">
+                            <span></span>
+                            Rotation pending
+                        </div>
+                        <small>Requires operational follow-up</small>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+</body>
+
+</html>
